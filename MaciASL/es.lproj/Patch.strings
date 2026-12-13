@@ -1,0 +1,35 @@
+/* Table View Cell */
+"463.title" = "Celda de vista de tabla";
+
+/* Text Cell */
+"290.title" = "Celda de texto";
+
+/* Text Cell */
+"291.title" = "Celda de texto";
+
+/* Close */
+"58.title" = "Cerrar";
+
+/* Before */
+"288.headerCell.title" = "Antes";
+
+/* Open */
+"56.title" = "Abrir";
+
+/* Text Cell */
+"311.title" = "Celda de texto";
+
+/* Apply */
+"57.title" = "Aplicar";
+
+/* Patch Text */
+"470.ibShadowedIsNilPlaceholder" = "Texto del parche";
+
+/* After */
+"289.headerCell.title" = "Después";
+
+/* 10 Patches, 10 Changes */
+"377.title" = "10 parches, 10 cambios";
+
+/* Window */
+"1.title" = "Ventana";

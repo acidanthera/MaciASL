@@ -1,0 +1,32 @@
+/* Generate SSDT */
+"1.title" = "Generar SSDT";
+
+/* Reset */
+"616.title" = "Restablecer";
+
+/* Cancel */
+"617.title" = "Cancelar";
+
+/* Logical CPUs (Greater than 0) */
+"517.title" = "CPU lógicas (más de 0)";
+
+/* OK */
+"618.title" = "Aceptar";
+
+/* Text Cell */
+"787.title" = "Celda de texto";
+
+/* Table View Cell */
+"864.title" = "Celda de vista de tabla";
+
+/* Generator Text */
+"873.ibShadowedIsNilPlaceholder" = "Texto del generador";
+
+/* Maximum Turbo Frequency (MHz) */
+"434.title" = "Frecuencia turbo máxima (MHz)";
+
+/* CPU Frequency (MHz) */
+"576.title" = "Frecuencia de la CPU (MHz)";
+
+/* Thermal Design Power (Watts) */
+"156.title" = "Potencia de diseño térmico (W)";

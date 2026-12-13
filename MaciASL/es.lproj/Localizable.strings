@@ -1,0 +1,17 @@
+/*  ‣  */
+"triangular-bullet" = " ‣ ";
+
+/* Presave */
+"presave" = "Guardar antes de abrir";
+
+/* Export Tableset */
+"export-tableset" = "Exportar conjunto de tablas";
+
+/* Cancel */
+"cancel" = "Cancelar";
+
+/* New from ACPI */
+"new-from-acpi" = "Nuevo a partir de ACPI";
+
+/* Open Selected */
+"open-selected" = "Abrir selección";
