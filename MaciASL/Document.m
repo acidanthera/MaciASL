@@ -305,7 +305,7 @@
 -(IBAction)landOnLine:(id)sender {
     [NSApp endSheet:_jump];
     [_jump orderOut:sender];
-    if ([[sender title] isEqualToString:@"Cancel"]) return;
+    if ([[sender title] isEqualToString:NSLocalizedString(@"cancel", @"Cancel")]) return;
     NSRange range = [self rangeForLine:_jumpLine];
     [_textView scrollRangeToVisible:range];
     [_textView showFindIndicatorForRange:range];

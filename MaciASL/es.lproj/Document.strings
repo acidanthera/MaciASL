@@ -1,0 +1,50 @@
+/* Log */
+"100452.label" = "Registro";
+
+/* Log */
+"100452.paletteLabel" = "Registro";
+
+/* Compile */
+"100270.paletteLabel" = "Compilar";
+
+/* Patch */
+"100453.label" = "Parche";
+
+/* Text Cell */
+"101414.title" = "Celda de texto";
+
+/* Go */
+"101819.title" = "Ir";
+
+/* Compile */
+"100270.label" = "Compilar";
+
+/* Label */
+"100101.title" = "Etiqueta";
+
+/* Patch */
+"100453.paletteLabel" = "Parche";
+
+/* Summary */
+"100271.paletteLabel" = "Resumen";
+
+/* Table View Cell */
+"101755.title" = "Celda de tabla";
+
+/* Summary */
+"100271.label" = "Resumen";
+
+/* Window */
+"5.title" = "Ventana";
+
+/* Filter Tree */
+"101597.placeholderString" = "Filtrar árbol";
+
+/* Jump To Line */
+"101816.title" = "Ir a la línea";
+
+/* Line: */
+"101832.title" = "Línea:";
+
+/* Cancel */
+"101823.title" = "Cancelar";

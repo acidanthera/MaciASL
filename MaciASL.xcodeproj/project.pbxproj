@@ -100,10 +100,15 @@
 
 /* Begin PBXFileReference section */
 		40A561FF212FFC7D00C83428 /* ru */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = ru; path = ru.lproj/Document.xib; sourceTree = "<group>"; };
+		ACE75A5E2026121300000000 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Document.strings; sourceTree = "<group>"; };
 		40A56200212FFC7E00C83428 /* ru */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = ru; path = ru.lproj/MainMenu.xib; sourceTree = "<group>"; };
+		ACE75A5E2026121300000001 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/MainMenu.strings; sourceTree = "<group>"; };
 		40A56201212FFC7E00C83428 /* ru */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = ru; path = ru.lproj/Patch.xib; sourceTree = "<group>"; };
+		ACE75A5E2026121300000002 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Patch.strings; sourceTree = "<group>"; };
 		40A56202212FFC7E00C83428 /* ru */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = ru; path = ru.lproj/SSDT.xib; sourceTree = "<group>"; };
+		ACE75A5E2026121300000003 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/SSDT.strings; sourceTree = "<group>"; };
 		40A562032132A16000C83428 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/Localizable.strings; sourceTree = "<group>"; };
+		ACE75A5E2026121300000004 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Localizable.strings; sourceTree = "<group>"; };
 		50CCDC5D22202620000981B0 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = "zh-Hans"; path = "zh-Hans.lproj/Document.xib"; sourceTree = "<group>"; };
 		50CCDC5E22202620000981B0 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = "zh-Hans"; path = "zh-Hans.lproj/MainMenu.xib"; sourceTree = "<group>"; };
 		50CCDC5F22202620000981B0 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = "zh-Hans"; path = "zh-Hans.lproj/Patch.xib"; sourceTree = "<group>"; };
@@ -431,6 +436,7 @@
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
+				es,
 				ru,
 				"zh-Hans",
 				Base,
@@ -566,6 +572,7 @@
 			isa = PBXVariantGroup;
 			children = (
 				40A561FF212FFC7D00C83428 /* ru */,
+				ACE75A5E2026121300000000 /* es */,
 				50CCDC5D22202620000981B0 /* zh-Hans */,
 				CEA354F025799E7900E17556 /* Base */,
 			);
@@ -576,6 +583,7 @@
 			isa = PBXVariantGroup;
 			children = (
 				40A56200212FFC7E00C83428 /* ru */,
+				ACE75A5E2026121300000001 /* es */,
 				50CCDC5E22202620000981B0 /* zh-Hans */,
 				CEA354F125799E7900E17556 /* Base */,
 			);
@@ -586,6 +594,7 @@
 			isa = PBXVariantGroup;
 			children = (
 				40A56201212FFC7E00C83428 /* ru */,
+				ACE75A5E2026121300000002 /* es */,
 				50CCDC5F22202620000981B0 /* zh-Hans */,
 				CEA354F225799E7900E17556 /* Base */,
 			);
@@ -596,6 +605,7 @@
 			isa = PBXVariantGroup;
 			children = (
 				40A56202212FFC7E00C83428 /* ru */,
+				ACE75A5E2026121300000003 /* es */,
 				50CCDC6022202620000981B0 /* zh-Hans */,
 				CEA354F325799E7900E17556 /* Base */,
 			);
@@ -607,6 +617,7 @@
 			children = (
 				CEC419DD213077FC002FB644 /* en */,
 				40A562032132A16000C83428 /* ru */,
+				ACE75A5E2026121300000004 /* es */,
 				50CCDC6122202620000981B0 /* zh-Hans */,
 			);
 			name = Localizable.strings;

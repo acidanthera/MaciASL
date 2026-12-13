@@ -1,0 +1,491 @@
+/* Loosen */
+"1512.title" = "Ampliar";
+
+/* Convert Hexadecimal */
+"1962.title" = "Convertir hexadecimal";
+
+/* Comment Selection */
+"2190.title" = "Comentar la selección";
+
+/* Text Cell */
+"686.title" = "Celda de texto";
+
+/* Text Cell */
+"2061.title" = "Celda de texto";
+
+/* Subscript */
+"1501.title" = "Subíndice";
+
+/* Multiline Label */
+"790.title" = "Etiqueta multilínea";
+
+/* Message */
+"2056.headerCell.title" = "Mensaje";
+
+/* Export Tableset... */
+"2101.title" = "Exportar conjunto de tablas…";
+
+/* Paste */
+"1269.title" = "Pegar";
+
+/* Compile */
+"874.title" = "Compilar";
+
+/* Open system DSDT by default */
+"760.title" = "Abrir la DSDT del sistema por omisión";
+
+/* Startup */
+"1659.title" = "Inicio";
+
+/* Paste Style */
+"1497.title" = "Pegar estilo";
+
+/* Device Properties */
+"2159.title" = "Propiedades del dispositivo";
+
+/* Preferences */
+"705.title" = "Preferencias";
+
+/* Make Upper Case */
+"1283.title" = "Convertir a mayúsculas";
+
+/* Patch Sources */
+"896.title" = "Fuentes de parches";
+
+/* Redo */
+"1265.title" = "Rehacer";
+
+/* Services */
+"130.title" = "Servicios";
+
+/* Select All */
+"1272.title" = "Seleccionar todo";
+
+/* Legacy */
+"2266.title" = "Anterior";
+
+/* Help */
+"492.title" = "Ayuda";
+
+/* Open Recent */
+"1969.title" = "Abrir reciente";
+
+/* OtherViews */
+"2197.title" = "Otras vistas";
+
+/* Name */
+"1143.headerCell.title" = "Nombre";
+
+/* Find Previous */
+"1305.title" = "Buscar anterior";
+
+/* MaciASL */
+"57.title" = "MaciASL";
+
+/* Page Setup… */
+"1976.title" = "Configurar página…";
+
+/* Show Fonts */
+"1482.title" = "Mostrar fuentes";
+
+/* Kern */
+"1508.title" = "Interletraje";
+
+/* OtherViews */
+"2119.title" = "Otras vistas";
+
+/* Enter Full Screen */
+"2075.title" = "Usar pantalla completa";
+
+/* File */
+"1965.title" = "Archivo";
+
+/* Isolate selected patch */
+"2082.title" = "Aislar el parche seleccionado";
+
+/* Code */
+"2057.headerCell.title" = "Código";
+
+/* Save */
+"1972.title" = "Guardar";
+
+/* Ligatures */
+"1504.title" = "Ligaduras";
+
+/* Bring All to Front */
+"5.title" = "Traer todo al frente";
+
+/* Tighten */
+"1511.title" = "Reducir";
+
+/* Item 3 */
+"2122.title" = "Elemento 3";
+
+/* Patch */
+"875.title" = "Parche";
+
+/* Autoload tables in the same directory */
+"gJB-Jr-pRb.title" = "Cargar tablas de la misma carpeta automáticamente";
+
+/* Superscript */
+"1500.title" = "Superíndice";
+
+/* Speech */
+"1279.title" = "Voz";
+
+/* Quit MaciASL */
+"136.title" = "Salir de MaciASL";
+
+/* Text Cell */
+"2169.title" = "Celda de texto";
+
+/* URL */
+"1144.headerCell.title" = "URL";
+
+/* Services */
+"131.title" = "Servicios";
+
+/* Copy */
+"1268.title" = "Copiar";
+
+/* Minimize */
+"23.title" = "Minimizar";
+
+/* MaciASL Help */
+"493.title" = "Ayuda de MaciASL";
+
+/* Copy Style */
+"1496.title" = "Copiar estilo";
+
+/* Device Properties */
+"2158.title" = "Propiedades del dispositivo";
+
+/* Sources */
+"893.label" = "Fuentes";
+
+/* Transformations */
+"1282.title" = "Transformaciones";
+
+/* Text Cell */
+"1146.title" = "Celda de texto";
+
+/* Find and Replace… */
+"1333.title" = "Buscar y reemplazar…";
+
+/* General */
+"724.label" = "General";
+
+/* Clear Menu */
+"1979.title" = "Vaciar menú";
+
+/* Undo */
+"1264.title" = "Deshacer";
+
+/* Code Coloring */
+"2096.title" = "Resaltar sintaxis";
+
+/* Line */
+"2058.headerCell.title" = "Línea";
+
+/* Baseline */
+"1492.title" = "Línea de base";
+
+/* Delete */
+"1271.title" = "Borrar";
+
+/* OtherViews */
+"2265.title" = "Otras vistas";
+
+/* Open… */
+"1968.title" = "Abrir…";
+
+/* Treat warnings as errors */
+"829.title" = "Tratar las advertencias como errores";
+
+/* Find Next */
+"1304.title" = "Buscar siguiente";
+
+/* Hide Others */
+"145.title" = "Ocultar las demás";
+
+/* Themes */
+"1643.title" = "Temas";
+
+/* Font */
+"1481.title" = "Fuente";
+
+/* Use All */
+"1507.title" = "Usar todas";
+
+/* Entry */
+"684.headerCell.title" = "Entrada";
+
+/* General */
+"724.paletteLabel" = "General";
+
+/* Dev */
+"QQx-LY-MKv.title" = "Desarrollo";
+
+/* Close */
+"1971.title" = "Cerrar";
+
+/* Name */
+"2166.headerCell.title" = "Nombre";
+
+/* Generate SSDT */
+"1614.title" = "Generar SSDT";
+
+/* Compiler Summary */
+"2038.title" = "Resumen del compilador";
+
+/* Lower */
+"1503.title" = "Bajar";
+
+/* Cancel */
+"2114.title" = "Cancelar";
+
+/* Text Cell */
+"2063.title" = "Celda de texto";
+
+/* Sources */
+"893.paletteLabel" = "Fuentes";
+
+/* Window */
+"19.title" = "Ventana";
+
+/* Use None */
+"1510.title" = "No usar";
+
+/* Item 2 */
+"2121.title" = "Elemento 2";
+
+/* Jump to Line */
+"1960.title" = "Ir a la línea";
+
+/* MaciASL and its developer take no responsibility for these patches */
+"925.title" = "MaciASL y sus desarrolladores no se hacen responsables de estos parches.";
+
+/* Tableset Selection */
+"2103.title" = "Seleccionar conjunto de tablas";
+
+/* Speech */
+"1278.title" = "Voz";
+
+/* Open Selected */
+"2110.title" = "Abrir selección";
+
+/* Use Default */
+"1499.title" = "Usar valor por omisión";
+
+/* iASL */
+"725.label" = "iASL";
+
+/* Capitalize */
+"1285.title" = "Poner en mayúscula la inicial de cada palabra";
+
+/* Text Cell */
+"2168.title" = "Celda de texto";
+
+/* About MaciASL */
+"58.title" = "Acerca de MaciASL";
+
+/* Smaller */
+"1488.title" = "Más pequeño";
+
+/* Cut */
+"1267.title" = "Cortar";
+
+/* Timestamp */
+"683.headerCell.title" = "Marca de tiempo";
+
+/* Show patching context */
+"1682.title" = "Mostrar el contexto del parche";
+
+/* Find */
+"1274.title" = "Buscar";
+
+/* Item 2 */
+"2199.title" = "Elemento 2";
+
+/* Stop Speaking */
+"1281.title" = "Detener locución";
+
+/* Update iASL */
+"1256.title" = "Actualizar iASL";
+
+/* Jump to Selection */
+"1307.title" = "Ir a la selección";
+
+/* Text Cell */
+"1145.title" = "Celda de texto";
+
+/* Open Recent */
+"1978.title" = "Abrir reciente";
+
+/* Log */
+"565.title" = "Registro";
+
+/* Edit */
+"1263.title" = "Editar";
+
+/* Value */
+"2167.headerCell.title" = "Valor";
+
+/* Enable remark messages */
+"738.title" = "Mostrar observaciones";
+
+/* Ligatures */
+"1491.title" = "Ligaduras";
+
+/* Paste and Match Style */
+"1270.title" = "Pegar con el mismo estilo";
+
+/* New */
+"1967.title" = "Nuevo";
+
+/* Tools */
+"872.title" = "Herramientas";
+
+/* Find… */
+"1303.title" = "Buscar…";
+
+/* Revert to Saved */
+"1974.title" = "Volver a la versión guardada";
+
+/* Font */
+"1480.title" = "Fuente";
+
+/* Use None */
+"1506.title" = "No usar";
+
+/* iASL Compiler: */
+"2260.title" = "Compilador iASL:";
+
+/* Item 3 */
+"2200.title" = "Elemento 3";
+
+/* MaciASL */
+"56.title" = "MaciASL";
+
+/* Check for Updates... */
+"CZT-ac-1F4.title" = "Buscar actualizaciones…";
+
+/* Extra compiler options: */
+"6cG-yS-yU6.title" = "Opciones extra del compilador:";
+
+/* Extra decompiler options: */
+"xbe-ZZ-cSz.title" = "Opciones extra del descompilador:";
+
+/* Raise */
+"1502.title" = "Subir";
+
+/* Window */
+"24.title" = "Ventana";
+
+/* Show All */
+"150.title" = "Mostrar todo";
+
+/* Item 1 */
+"2120.title" = "Elemento 1";
+
+/* Zoom */
+"239.title" = "Zoom";
+
+/* Label */
+"2051.title" = "Etiqueta";
+
+/* Interface */
+"1678.title" = "Interfaz";
+
+/* Enable optimization messages */
+"742.title" = "Mostrar mensajes de optimización";
+
+/* Text Cell */
+"685.title" = "Celda de texto";
+
+/* Transformations */
+"1277.title" = "Transformaciones";
+
+/* Baseline */
+"1498.title" = "Línea de base";
+
+/* iASL */
+"725.paletteLabel" = "iASL";
+
+/* Make Lower Case */
+"1284.title" = "Convertir a minúsculas";
+
+/* Show error suggestions */
+"1718.title" = "Mostrar sugerencias para errores";
+
+/* Bigger */
+"1487.title" = "Más grande";
+
+/* Show Colors */
+"1494.title" = "Mostrar colores";
+
+/* Stable */
+"2267.title" = "Estable";
+
+/* Tools */
+"873.title" = "Herramientas";
+
+/* iASL Log */
+"645.title" = "Registro de iASL";
+
+/* AMainMenu */
+"29.title" = "Menú principal";
+
+/* Item 1 */
+"2198.title" = "Elemento 1";
+
+/* Start Speaking */
+"1280.title" = "Iniciar locución";
+
+/* Use Selection for Find */
+"1306.title" = "Usar la selección para buscar";
+
+/* Current Compiler: */
+"786.title" = "Compilador actual:";
+
+/* Print… */
+"1977.title" = "Imprimir…";
+
+/* Hide MaciASL */
+"134.title" = "Ocultar MaciASL";
+
+/* Edit */
+"1262.title" = "Editar";
+
+/* Use Default */
+"1509.title" = "Usar valor por omisión";
+
+/* Kern */
+"1490.title" = "Interletraje";
+
+/* Preferences… */
+"129.title" = "Preferencias…";
+
+/* Open All */
+"2127.title" = "Abrir todo";
+
+/* File */
+"1966.title" = "Archivo";
+
+/* Find */
+"1302.title" = "Buscar";
+
+/* Help */
+"491.title" = "Ayuda";
+
+/* Save As… */
+"1973.title" = "Guardar como…";
+
+/* Compiler Options */
+"778.title" = "Opciones del compilador";
+
+/* Use Default */
+"1505.title" = "Usar valor por omisión";
+
+/* Text Cell */
+"2065.title" = "Celda de texto";
